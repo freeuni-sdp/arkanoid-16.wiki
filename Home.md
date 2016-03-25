@@ -18,11 +18,11 @@
 
 **LevelView** ში ხდება Level-ის არჩევა
 
-![LevelView](wiki/LevelView.PNG)
+![LevelView](wiki/LevelView.png)
 
 **SpaceView** თამაში წაგებამდე
 
-![MazeView](wiki/MazeView.PNG)
+![MazeView](wiki/RoomView.png)
 
 
 ---
@@ -63,11 +63,15 @@
 ---
 
 ## თამაშის გაფართოების მექანიზმები
-### HEADER
+### ახალი ტიპის ობიექტების შემოღება
+![Gobj.class.uml](wiki/Gobj.class.png)
 
---
 
-### HEADER
+შეისწავლეთ ზემოთნაჩვენები კლასები. მოიფიქრეთ როგორ გააფართოვებდით აპლიკაციას შემდეგი ახალი არსებებით:
+
+* ბურთი რომელინ ნელდება
+* ნიჩაბი რომელიც ლაზერს ისვრის
+* კედელი რომელიც მოძრაობს
 
 ---
 
