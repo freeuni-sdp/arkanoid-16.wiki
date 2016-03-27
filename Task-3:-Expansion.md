@@ -12,10 +12,13 @@
 ### #4. Bomb-bricks
 
 
+### #5. Scrolling wall
+
+
 ### #6. Swing implementation of level view
 
 
-### #7. Swing implementation of space view
+### #7. Swing implementation of room view
 
 
 ### #8. GameOver
@@ -51,4 +54,19 @@
 ### #18. Enables the paddleTo Fire Laser Beams
 
 
+### #19. Brick types with points
+
+
 ### #20. Slows Down The Energy Ball
+
+
+### #21. Multiple hits to destroy _gray_ wall
+
+
+### #22. Autopilot for 5sec
+
+
+### #23. Boss fight
+
+
+### #24. Kill capsule
