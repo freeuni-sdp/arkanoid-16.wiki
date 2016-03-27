@@ -27,10 +27,7 @@
 ### #9. Pause - save - restore
 
 
-### #10. Wormhole 
-
-
-### #11. Three Lives
+### #10. Wormhole
 
 
 ### #12. High Score
