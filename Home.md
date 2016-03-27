@@ -20,7 +20,7 @@
 
 ![LevelView](wiki/LevelView.png)
 
-**SpaceView** თამაში წაგებამდე
+**RoomView** თამაში წაგებამდე
 
 ![MazeView](wiki/RoomView.png)
 
