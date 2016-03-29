@@ -21,6 +21,9 @@
 ### #7. Swing implementation of room view
 
 
+### #8. Game over
+
+
 ### #9. Pause - save - restore
 
 
