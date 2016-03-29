@@ -30,6 +30,9 @@
 ### #10. Wormhole
 
 
+### #11. Lost ball removes one life and restarts
+
+
 ### #12. Score Counting
 
 
