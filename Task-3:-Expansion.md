@@ -1,6 +1,6 @@
 აღწერეთ რა ცვლილებები გახდებოდა საჭირო თქვენთვის მონიჭებული Issue-ს განსახორციელებლად.
 
-### #1. Level description
+### #1. Advancing from level to level
 
 
 ### #2. Sinking wall
