@@ -15,6 +15,9 @@
 ### #5. Scrolling wall
 
 
+### #6. Speed up
+
+
 ### #8. Game over
 
 
