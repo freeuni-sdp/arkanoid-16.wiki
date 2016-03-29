@@ -30,7 +30,7 @@
 ### #10. Wormhole
 
 
-### #12. High Score
+### #12. Score Counting
 
 
 ### #13. Expands the padlle
