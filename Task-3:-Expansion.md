@@ -15,12 +15,6 @@
 ### #5. Scrolling wall
 
 
-### #6. Swing implementation of level view
-
-
-### #7. Swing implementation of room view
-
-
 ### #8. Game over
 
 
