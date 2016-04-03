@@ -36,25 +36,25 @@
 ### #13. Expands the padlle
 
 
-### #14. Gives The Player an extra paddle
+### #14. Gives The Player an extra paddle `P`
 
 
-### #15. Allows The Player To Break Into The Next Level
+### #15. Allows The Player To Break Into The Next Level `B`
 
 
-### #16. Splits The Energy Ball Into Three
+### #16. Splits The Energy Ball Into Three `D`
 
 
-### #17. Catches The Energy Ball
+### #17. Catches The Energy Ball `G`
 
 
-### #18. Enables the paddleTo Fire Laser Beams
+### #18. Enables the paddleTo Fire Laser Beams `L`
 
 
 ### #19. Brick types with points
 
 
-### #20. Slows Down The Energy Ball
+### #20. Slows Down The Energy Ball `S`
 
 
 ### #21. Multiple hits to destroy _gray_ wall
@@ -66,7 +66,7 @@
 ### #23. Boss fight
 
 
-### #24. Kill capsule
+### #24. Kill capsule `K`
 
 
 ### #25. Swing implementation of level view
