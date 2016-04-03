@@ -73,3 +73,7 @@
 
 
 ### #26. Swing implementation of room view
+
+
+### #27. Paddle reflection angle depends on collision point
+
