@@ -19,7 +19,7 @@
 
 
 ### #8. Game over
-
+   პროექტს დაემატა ახალი კლასები:  GameOverView და GameOverPresenter. შესაბამისად ახალი ფუნქციონალი ჩაემატა ViewFactory-ში და TerminalViewFactory-ში. GameOverView პასუხისმგებელია ეკრანზე გამოიტანოს თამაშის დამთავრების ტექსტი და მომხმარებელს მისცეს საშუალება აირჩიოს უნდა თუ არა თამაშის თავიდან დაწყება. მომხმარებლის input-ი გადაეცემა GameOverPresenter-ს, რომლის საშუალებითაც ViewController-ი ან აგრძელებს თამაშს ან წყვეტს.
 
 ### #9. Pause - save - restore
 
