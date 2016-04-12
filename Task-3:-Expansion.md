@@ -59,6 +59,10 @@ Edit: getBall() გადავიდა Game კლასში.
 
 
 ### #21. Multiple hits to destroy _gray_ wall
+დამატებული კლასები: MyBrick, GrayTestLevelBuilder. 
+MyBrick არის Brick ობიექტის შვილობილი და გადატვირთული აქვს interact მეთოდი ისე, რომ სანამ ცვლადი n (default n = 2, აღწერილია MyBrick-ში) არ გახდება 0, მანამდე _isAlive არის true ანუ brick ცოცხალია და არ ქრება. გადატვირთული მაქვს ასევე isAlive() მეთოდი, ამის გარეშე გამოიძახებდა მშობელი კლასის (Brick)  isAlive() მეთოდს და პირველივე დარტყმისას გააქრობდა brick-ს. აქვს setN(int n) მეთოდი, რომ საჭირო ადგილებში სხვა კლასებიდან შეგვეძლოს n-ისთვის სასურველი მნიშვნელობის მინიჭება (მაგ. ტურების მიხედვით სხვადასხვა).
+GrayTestLevelBuilder შევქმენი სატესტო ლეველი ჩემი ნაწილის დასატესტად, დავამატე LevelRegistry-შიც. BrickColor-ში დავამატე ‘gray’, CellContent-ში დავამატე ‘GrayBrick’ და BrickPresenter-ის color2content-ში ჩავამატე  GrayBrick-ის შემთხვევა, რომელიც აღწერილი მაქვს TerminalRoomView-ს updateCell მეთოდში (gray ფერი ვერ ვიპოვე და სხვა ფერები მივანიჭე); ბოლოს აღწერილი ნაბიჯები იმისთვის, რომ გამორჩეული იყოს მეტი სიცოცხლის მქონე აგური. 
+
 
 
 ### #22. Autopilot for 5sec
