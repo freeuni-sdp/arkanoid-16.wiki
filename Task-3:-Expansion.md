@@ -53,7 +53,8 @@ Edit: getBall() გადავიდა Game კლასში.
 
 
 ### #19. Brick types with points
-
+  **დამატებული კლასები:** BrickColorStrategy (abstract)
+ქულების სისტემა Brick-ებისთვის მოვაგვარეთ სტრატეჯი პატერნით. თითოეული Brick-ის ფერისთვის შევქმენით BrickColorStrategy-ს შვილობილი კლასი, რომელსაც გადატვირთული აქვს getScore() მეთოდი. 
 
 ### #20. Slows Down The Energy Ball `S`
 დამატებული კლასები: SlowBallCapsule.
