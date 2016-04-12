@@ -56,7 +56,8 @@ Edit: getBall() გადავიდა Game კლასში.
 
 
 ### #20. Slows Down The Energy Ball `S`
-
+დამატებული კლასები: SlowBallCapsule.
+SlowBallCapsule არის Capsule-ის შვილობილი კლასი, რომელიც ანახევრებს ბურთის(ების) სიჩქარეს. მიმდინარე ჩოგანს ანაცვლებს TimerPaddle-ით, რომელიც 5 წამის შემდეგ ჩოგანს აჯახებს ReturnCapsule-ს რომელიც ბურთს(ებს) აჩქარებს. 
 
 ### #21. Multiple hits to destroy _gray_ wall
 დამატებული კლასები: MyBrick, GrayTestLevelBuilder. 
