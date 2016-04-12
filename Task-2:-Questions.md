@@ -82,17 +82,17 @@ TODO - აქ ჩაწერეთ თქვენი პასუხი
 ### 18. კოდში რამოდენიმე ადგილას გამოიყენება if (other instanceof Brick) -ის მაგვარი ტიპის შემმოწმებელი პირობითი ოპერატორები, რომლებსაც ხანდახან მოყვება type cast-ი. რომელ SOLID პრინციპს არღვევს ასეთი მიდგომა? მოიყვანეთ მაგალითი თუ როგორ შეცვლიდით კოდს იმსათვის რომ Ball-ის interact მეთოდში არ მომხდარიყო კასტი. 
 
 მოცემული კოდი არღვევს L (ლისკოვის ჩანაცვლებადობის) პრინციპს. მისი გამოსწორების ერთ-ერთი მეთოდია:
-` public void interact(KillerBrick other) {
-       decreaseNumBalls();
-       if(_numBalls == 0) {
-           for (LifeLostListener listener : _listeners)
-              listener.lifeLost();
-        }
-  }
-  
-  public void interact(Brick other){
-        this.bounceFrom(other.getShape());
-  }`
+>  public void interact(KillerBrick other) {
+>        decreaseNumBalls();
+>        if(_numBalls == 0) {
+>            for (LifeLostListener listener : _listeners)
+>               listener.lifeLost();
+>         }
+>   }
+>   
+>   public void interact(Brick other){
+>         this.bounceFrom(other.getShape());
+>   }
 
 ### 19. გაეცანით class GobjPresenter<T extends Gobj> ჯენერიქ კლასს. რა უპირატესობა აქვს ამ შემთხვევაში ჯენერიქის გამოყენებას. რა დიზაინის "სიუშნოვე"-ებს წავაწყდებოდით GobjPresenter-ი რომ არ ყოფილიყო ჯენერიქი?
 TODO - აქ ჩაწერეთ თქვენი პასუხი
