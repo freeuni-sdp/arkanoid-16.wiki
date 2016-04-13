@@ -84,6 +84,7 @@ Game.java კლასში private ცვლადად დავამატ
 
 
 ### #15. Allows The Player To Break Into The Next Level `B`
+შეიქმნა დამატებითი კლასი BreakCapsule რომელიც Capsule კლასის შვილობილია. მის Paddle-თან ინტერაქციის შემთხვევაში თამაში შემდეგ დონეზე გადადის. ამის განსახორციელებლად, ინტერაქციის დროს ხდება ყველა killable Brick-ის დახოცვა, რაც ჩვენი თამაშის წესების მიხედვით შემდეგ ტურში გადასასვლელი პირობაა. ამის გასაკეთებლად წინაპირობად დამჭირდა Capsule კლასის ინსტანს ცვლადის Room _room-ის მოდიფაიერის private-დან protected-ად გადაკეთება რათა მასზე წვდომა მქონოდა BreakCapsule კლასში. _room.getObjs() მეთოდით _room-იდან ამოვიღე _room-ში ყველა ობიექტის სიმრავლე, ამათგან ამოვარჩიე killable  Brick ობიექტები და BreakCapsule კლასშივე შექმნილ KillerBrick ობიექტთან ინტერაქცია გავუკეთე, ანუ ყველა killable Brick-ისთვის გამოვიძახე interact(KillerBrick kBrick), ხოლო თავად Brick კლასში interact(Gobj other) მეთოდში ცვლილება შევიტანე ისე, რომ თუ other ობიექტი KillerBrick ტიპისაა მაშინ ობიექტი რომელზეც ეს interact გამოიძახეს კვდება.
 
 
 ### #16. Splits The Energy Ball Into Three `D`
