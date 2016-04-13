@@ -137,7 +137,7 @@ LevelBossBuilder FrameBuilder-ის შვილობილი კლასი
 
 
 ### #25. Swing implementation of level view
-
+swing დირექტორიაში დავამატე SwingLevelView და SwingIntoView კლასები, რომელთაც აქვთ TerminalLevelView და TerminalIntoView-ების შესაბამისი ინტერფეისები. SwingIntoView კანვასზე გამოაქვს მისასალმებელი ტექსტი და ელოდება ღილაკის დაჭერას, რის შემდეგაც გადადის SwingLevelView-ზე. ეს კლასი, თავის მხრივ, ხატავს ლეველების ჩამონათვალს და იუზერს აძლევს საშუალებას აირჩიოს სასურველი დონე ისრების მეშვეობით. არჩევის შემდეგ იუზერი აჭერს ენტერ ღილაკს და იწყება თამაში. 
 
 ### #26. Swing implementation of room view
 ამ დავალებაში საჭირო იყო შეგვექმნა SwingRoomView კლასი რომელსაც ViewController_ი SwingViewFactory ის გამოყენებით შექმნიდა და 'გაუშვებდა', რაც იმას ნიშნავს, რომ მომხმარებელს უკვე არჩეული ექნებოდა ტური და დაიწყებოდა თამაში, სწორედ თამაშის მსვლელობის ვიზუალურ ასახვაზე და მომხმარებელთან ურთიერთქმედებაზეა პასუხისმგებელი SwingRoomView. ის არის RoomView_ს შვილობილი კლასი და აექსტენდებს CellUpdateListener და StatusUpdateListener ინტერფეისებს, შესაბამისად მას აქვს ორი ძირითადი მეთოდი: show და updateCell. 
